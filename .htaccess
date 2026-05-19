@@ -1,0 +1,13 @@
+<Files .env>
+    Order allow,deny
+    Deny from all
+</Files>
+Options -Indexes
+DirectoryIndex index.php
+
+RewriteEngine On
+RewriteBase /pgbrowser/
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]

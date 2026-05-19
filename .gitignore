@@ -1,0 +1,19 @@
+# Environment
+.env
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Generated assets (rebuild with: npm run build:css)
+/assets/css/tailwind.css
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.claude/
